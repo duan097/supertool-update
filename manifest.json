@@ -1,0 +1,9 @@
+{
+  "version": "2.2-enhanced",
+  "date": "2026-12-28",
+  "notes": "V2.2 增量补丁：通道探测修复、设备档案 Web 优先、升级通道（含 raw 被墙时 jsDelivr 镜像降级）、界面打磨、窗口自适应、DL 救砖",
+  "package": {
+    "url": "https://raw.githubusercontent.com/duan097/supertool-update/main/update_patch.zip",
+    "md5": "4fd47f3c8fdef58af670df9c6f3fd878"
+  }
+}
